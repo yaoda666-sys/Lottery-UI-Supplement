@@ -3,7 +3,7 @@
   background-image:none;
   position:relative;
   left:-45px;
-  width:615px;
+  width:621px;
   margin-left:auto;
   margin-right:auto;
   text-align:left;
@@ -16,7 +16,7 @@
   position:absolute;
   z-index:0;
 }
-#u160 {
+#u175 {
   border-width:0px;
   position:absolute;
   left:45px;
@@ -26,14 +26,14 @@
   display:flex;
   transition:none;
 }
-#u160 .text {
+#u175 .text {
   position:absolute;
   align-self:center;
   padding:2px 2px 2px 2px;
   box-sizing:border-box;
   width:100%;
 }
-#u160_img {
+#u175_img {
   border-width:0px;
   position:absolute;
   left:0px;
@@ -41,13 +41,13 @@
   width:267px;
   height:602px;
 }
-#u160_text {
+#u175_text {
   border-width:0px;
   word-wrap:break-word;
   text-transform:none;
   visibility:hidden;
 }
-#u161 {
+#u176 {
   border-width:0px;
   position:absolute;
   left:390px;
@@ -57,14 +57,14 @@
   display:flex;
   transition:none;
 }
-#u161 .text {
+#u176 .text {
   position:absolute;
   align-self:center;
   padding:2px 2px 2px 2px;
   box-sizing:border-box;
   width:100%;
 }
-#u161_img {
+#u176_img {
   border-width:0px;
   position:absolute;
   left:0px;
@@ -72,7 +72,69 @@
   width:270px;
   height:602px;
 }
-#u161_text {
+#u176_text {
+  border-width:0px;
+  word-wrap:break-word;
+  text-transform:none;
+  visibility:hidden;
+}
+#u177 {
+  border-width:0px;
+  position:absolute;
+  left:45px;
+  top:585px;
+  width:282px;
+  height:39px;
+  display:flex;
+  transition:none;
+}
+#u177 .text {
+  position:absolute;
+  align-self:center;
+  padding:2px 2px 2px 2px;
+  box-sizing:border-box;
+  width:100%;
+}
+#u177_img {
+  border-width:0px;
+  position:absolute;
+  left:0px;
+  top:0px;
+  width:282px;
+  height:39px;
+}
+#u177_text {
+  border-width:0px;
+  word-wrap:break-word;
+  text-transform:none;
+  visibility:hidden;
+}
+#u178 {
+  border-width:0px;
+  position:absolute;
+  left:384px;
+  top:585px;
+  width:282px;
+  height:39px;
+  display:flex;
+  transition:none;
+}
+#u178 .text {
+  position:absolute;
+  align-self:center;
+  padding:2px 2px 2px 2px;
+  box-sizing:border-box;
+  width:100%;
+}
+#u178_img {
+  border-width:0px;
+  position:absolute;
+  left:0px;
+  top:0px;
+  width:282px;
+  height:39px;
+}
+#u178_text {
   border-width:0px;
   word-wrap:break-word;
   text-transform:none;

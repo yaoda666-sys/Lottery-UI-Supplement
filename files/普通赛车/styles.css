@@ -2,8 +2,8 @@
   margin:0px;
   background-image:none;
   position:relative;
-  left:-35px;
-  width:671px;
+  left:-28px;
+  width:680px;
   margin-left:auto;
   margin-right:auto;
   text-align:left;
@@ -16,7 +16,7 @@
   position:absolute;
   z-index:0;
 }
-#u143 {
+#u145 {
   border-width:0px;
   position:absolute;
   left:35px;
@@ -26,14 +26,14 @@
   display:flex;
   transition:none;
 }
-#u143 .text {
+#u145 .text {
   position:absolute;
   align-self:center;
   padding:2px 2px 2px 2px;
   box-sizing:border-box;
   width:100%;
 }
-#u143_img {
+#u145_img {
   border-width:0px;
   position:absolute;
   left:0px;
@@ -41,13 +41,13 @@
   width:275px;
   height:604px;
 }
-#u143_text {
+#u145_text {
   border-width:0px;
   word-wrap:break-word;
   text-transform:none;
   visibility:hidden;
 }
-#u144 {
+#u146 {
   border-width:0px;
   position:absolute;
   left:427px;
@@ -57,14 +57,14 @@
   display:flex;
   transition:none;
 }
-#u144 .text {
+#u146 .text {
   position:absolute;
   align-self:center;
   padding:2px 2px 2px 2px;
   box-sizing:border-box;
   width:100%;
 }
-#u144_img {
+#u146_img {
   border-width:0px;
   position:absolute;
   left:0px;
@@ -72,7 +72,69 @@
   width:279px;
   height:601px;
 }
-#u144_text {
+#u146_text {
+  border-width:0px;
+  word-wrap:break-word;
+  text-transform:none;
+  visibility:hidden;
+}
+#u147 {
+  border-width:0px;
+  position:absolute;
+  left:28px;
+  top:580px;
+  width:282px;
+  height:39px;
+  display:flex;
+  transition:none;
+}
+#u147 .text {
+  position:absolute;
+  align-self:center;
+  padding:2px 2px 2px 2px;
+  box-sizing:border-box;
+  width:100%;
+}
+#u147_img {
+  border-width:0px;
+  position:absolute;
+  left:0px;
+  top:0px;
+  width:282px;
+  height:39px;
+}
+#u147_text {
+  border-width:0px;
+  word-wrap:break-word;
+  text-transform:none;
+  visibility:hidden;
+}
+#u148 {
+  border-width:0px;
+  position:absolute;
+  left:426px;
+  top:575px;
+  width:282px;
+  height:39px;
+  display:flex;
+  transition:none;
+}
+#u148 .text {
+  position:absolute;
+  align-self:center;
+  padding:2px 2px 2px 2px;
+  box-sizing:border-box;
+  width:100%;
+}
+#u148_img {
+  border-width:0px;
+  position:absolute;
+  left:0px;
+  top:0px;
+  width:282px;
+  height:39px;
+}
+#u148_text {
   border-width:0px;
   word-wrap:break-word;
   text-transform:none;

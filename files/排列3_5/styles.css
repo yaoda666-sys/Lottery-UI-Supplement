@@ -16,7 +16,7 @@
   position:absolute;
   z-index:0;
 }
-#u179 {
+#u199 {
   border-width:0px;
   position:absolute;
   left:61px;
@@ -26,14 +26,14 @@
   display:flex;
   transition:none;
 }
-#u179 .text {
+#u199 .text {
   position:absolute;
   align-self:center;
   padding:2px 2px 2px 2px;
   box-sizing:border-box;
   width:100%;
 }
-#u179_img {
+#u199_img {
   border-width:0px;
   position:absolute;
   left:0px;
@@ -41,13 +41,13 @@
   width:274px;
   height:610px;
 }
-#u179_text {
+#u199_text {
   border-width:0px;
   word-wrap:break-word;
   text-transform:none;
   visibility:hidden;
 }
-#u180 {
+#u200 {
   border-width:0px;
   position:absolute;
   left:440px;
@@ -57,14 +57,14 @@
   display:flex;
   transition:none;
 }
-#u180 .text {
+#u200 .text {
   position:absolute;
   align-self:center;
   padding:2px 2px 2px 2px;
   box-sizing:border-box;
   width:100%;
 }
-#u180_img {
+#u200_img {
   border-width:0px;
   position:absolute;
   left:0px;
@@ -72,7 +72,69 @@
   width:270px;
   height:607px;
 }
-#u180_text {
+#u200_text {
+  border-width:0px;
+  word-wrap:break-word;
+  text-transform:none;
+  visibility:hidden;
+}
+#u201 {
+  border-width:0px;
+  position:absolute;
+  left:61px;
+  top:586px;
+  width:282px;
+  height:39px;
+  display:flex;
+  transition:none;
+}
+#u201 .text {
+  position:absolute;
+  align-self:center;
+  padding:2px 2px 2px 2px;
+  box-sizing:border-box;
+  width:100%;
+}
+#u201_img {
+  border-width:0px;
+  position:absolute;
+  left:0px;
+  top:0px;
+  width:282px;
+  height:39px;
+}
+#u201_text {
+  border-width:0px;
+  word-wrap:break-word;
+  text-transform:none;
+  visibility:hidden;
+}
+#u202 {
+  border-width:0px;
+  position:absolute;
+  left:428px;
+  top:578px;
+  width:282px;
+  height:39px;
+  display:flex;
+  transition:none;
+}
+#u202 .text {
+  position:absolute;
+  align-self:center;
+  padding:2px 2px 2px 2px;
+  box-sizing:border-box;
+  width:100%;
+}
+#u202_img {
+  border-width:0px;
+  position:absolute;
+  left:0px;
+  top:0px;
+  width:282px;
+  height:39px;
+}
+#u202_text {
   border-width:0px;
   word-wrap:break-word;
   text-transform:none;
